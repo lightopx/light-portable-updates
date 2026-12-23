@@ -1,6 +1,6 @@
 {
-    "mandatory":  true,
-    "version":  "0.12.3",
-    "downloadUrl":  "https://github.com/lightopx/light-portable-updates/releases/latest/download/light-portable.zip",
-    "notes":  "ExpressVPN + Windscribe + Cloudflare One, mejoras en Global Quests, Centro Pro y actualización obligatoria automática."
+  "mandatory": true,
+  "version": "0.13.0",
+  "downloadUrl": "https://github.com/lightopx/light-portable-updates/releases/latest/download/light-portable.zip",
+  "notes": "Cambio de región sin VPN, Global Quests ampliado, Orbs mejorado, elegibilidad con motivos completos, Centro Pro rediseñado, bóveda segura, foto de perfil, tema negro/rojo/blanco, insignias, indicador de actividad, autoactualización y inicio con el sistema."
 }

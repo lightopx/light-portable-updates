@@ -2,6 +2,6 @@
   "mandatory": true,
   "version": "0.14.0",
   "downloadUrl": "https://github.com/lightopx/light-portable-updates/releases/latest/download/light-portable.zip",
-  "sha256": "1f9b2ee1a249b7177ad11ee9e76e9ef5872115b6b104dd861f70e23ffe8442f2",
-  "notes": "Quests Complete 0.14.0: nueva identidad Quests Complete, farm de juegos automatico al abrir la app tras iniciar sesion, seguridad reforzada en actualizaciones (HTTPS, SHA-256 obligatorio, ZIP validado) e inclusion de las mejoras de 0.13.1 (insignias por niveles y Global Quests sin regiones desconocidas)."
+  "sha256": "364bd80a77b2cb02b1763efe8ebc158e379653cc89f8817ca3a28a5ea94854fb",
+  "notes": "Quests Complete 0.14.0: nueva identidad Quests Complete, farm de juegos automatico al abrir la app tras iniciar sesion, inicio con Windows corregido, seguridad reforzada en actualizaciones (HTTPS, SHA-256 obligatorio, ZIP validado) e inclusion de las mejoras de 0.13.1 (insignias por niveles y Global Quests sin regiones desconocidas)."
 }
